@@ -3,7 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Musafir Cafe</title>
+  <title>Musafir Cafe | Coffee for every traveler</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=DM+Serif+Display&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,17 +18,30 @@
       <ul class="nav-links">
         <li><a href="#menu">Menu</a></li>
         <li><a href="#inside">Inside</a></li>
-        <li><a href="#visit">Visit us</a></li>
+        <li><a href="#visit" class="btn btn-primary btn-small">Visit us</a></li>
       </ul>
     </div>
   </header>
 
   <!-- HERO -->
   <section class="hero" id="top">
-    <div class="container">
-      <h1>Every journey begins with a good cup.</h1>
-      <p>Musafir means traveler. Come in from the road and find a warm seat, slow coffee and a story to take with you.</p>
-      <a href="#menu" class="btn">See the menu</a>
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <p class="note">Coffee for every traveler</p>
+        <h1>Every journey begins with a good cup.</h1>
+        <p class="lead">Musafir means traveler. Come in from the road and find a warm seat, slow coffee and a story to take with you.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">See the menu</a>
+          <a href="#visit" class="btn btn-light">Find us</a>
+        </div>
+      </div>
+
+      <div class="postcard hero-card">
+        <span class="stamp">☕</span>
+        <p class="hand">Dear traveler,</p>
+        <p class="hand">your table is waiting, your cup is warm.</p>
+        <p class="hand sign">Greetings from Musafir Cafe</p>
+      </div>
     </div>
   </section>
 
@@ -33,32 +49,52 @@
   <section class="menu" id="menu">
     <div class="container">
       <h2>What we pour and bake</h2>
-      <ul class="menu-list">
-        <li><span>Espresso</span><span>₹120</span></li>
-        <li><span>Cappuccino</span><span>₹160</span></li>
-        <li><span>Cold brew</span><span>₹190</span></li>
-        <li><span>Musafir Special</span><span>₹210</span></li>
-        <li><span>Butter croissant</span><span>₹140</span></li>
-      </ul>
+      <p class="note">Made fresh, served slow</p>
+
+      <div class="menu-grid">
+        <div class="menu-card">
+          <h3>Coffee</h3>
+          <ul>
+            <li><span class="name">Espresso</span><span class="dots"></span><span class="price">₹120</span></li>
+            <li><span class="name">Cappuccino</span><span class="dots"></span><span class="price">₹160</span></li>
+            <li><span class="name">Cold brew</span><span class="dots"></span><span class="price">₹190</span></li>
+            <li><span class="name">Musafir Special</span><span class="dots"></span><span class="price">₹210</span></li>
+          </ul>
+        </div>
+        <div class="menu-card">
+          <h3>Bakery</h3>
+          <ul>
+            <li><span class="name">Butter croissant</span><span class="dots"></span><span class="price">₹140</span></li>
+            <li><span class="name">Banana walnut loaf</span><span class="dots"></span><span class="price">₹130</span></li>
+            <li><span class="name">Cheese toastie</span><span class="dots"></span><span class="price">₹170</span></li>
+            <li><span class="name">Fudge brownie</span><span class="dots"></span><span class="price">₹120</span></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- INSIDE MUSAFIR -->
+  <!-- INSIDE -->
   <section class="inside" id="inside">
     <div class="container">
       <h2>Inside Musafir</h2>
+      <p class="note">Postcards from our walls</p>
+
       <div class="inside-grid">
-        <figure class="inside-item">
+        <figure class="postcard small">
+          <span class="stamp">1</span>
           <blockquote>Come as a stranger. Leave with a story.</blockquote>
-          <figcaption>The long shared table.</figcaption>
+          <figcaption>The long shared table</figcaption>
         </figure>
-        <figure class="inside-item">
+        <figure class="postcard small">
+          <span class="stamp">2</span>
           <blockquote>A wall of maps, and no wrong turns.</blockquote>
-          <figcaption>Pin a place you have been.</figcaption>
+          <figcaption>Pin a place you have been</figcaption>
         </figure>
-        <figure class="inside-item">
+        <figure class="postcard small">
+          <span class="stamp">3</span>
           <blockquote>Leave a postcard, take a postcard.</blockquote>
-          <figcaption>The traveler's shelf.</figcaption>
+          <figcaption>The traveler's shelf</figcaption>
         </figure>
       </div>
     </div>
@@ -67,10 +103,19 @@
   <!-- VISIT -->
   <section class="visit" id="visit">
     <div class="container">
-      <h2>Rest your feet with us</h2>
-      <p>12 Wanderer's Lane, Your City</p>
-      <p>Monday to Sunday: 7 am to 9 pm</p>
-      <p>Phone: available on request</p>
+      <div class="ticket">
+        <div>
+          <h2>Rest your feet with us</h2>
+          <p>12 Wanderer's Lane, Your City</p>
+          <p>Phone: available on request</p>
+          <a href="#" class="btn btn-primary">Get directions</a>
+        </div>
+        <ul class="hours">
+          <li><span>Mon to Fri</span><span>7 am to 9 pm</span></li>
+          <li><span>Saturday</span><span>8 am to 10 pm</span></li>
+          <li><span>Sunday</span><span>8 am to 6 pm</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
