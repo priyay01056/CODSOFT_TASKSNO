@@ -1,4 +1,3 @@
-
 :root {
     --background: #F5F1E8;
     --sage-light: #DCE5D5;
@@ -361,7 +360,7 @@ footer {
 }
 
 .project-card .project-links a {
-   text-decoration: none !important;
+    text-decoration: none !important;
     background-color: #8A9A7B !important;
     color: #FFFFFF !important;
     padding: 10px 20px;
@@ -393,11 +392,11 @@ footer {
     transform: translateY(-3px);
 }
 
-
 .project-links a:hover {
     background-color: #344638;
     transform: translateY(-3px);
 }
+
 /* ABOUT PROFILE IMAGE */
 
 .about-image {
@@ -409,7 +408,6 @@ footer {
     margin: 0 auto 25px;
     border: 4px solid #DCE5D5;
 }
-/* PROJECT IMAGES */
 
 /* PROJECT IMAGES */
 
@@ -428,11 +426,26 @@ footer {
     border-radius: 14px;
     margin: 15px 0;
 }
+
+/* CONTACT DETAILS (EMAIL + PHONE) */
+
 .contact-details {
     list-style: none;
     padding: 0;
     margin: 1rem 0 1.5rem;
 }
+
 .contact-details li {
     margin-bottom: 0.4rem;
+}
+
+.contact-details a {
+    color: inherit;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    transition: 0.3s;
+}
+
+.contact-details a:hover {
+    opacity: 0.7;
 }
